@@ -21,11 +21,6 @@ The first request after a period of inactivity may take about a minute while the
 | Backend | Node.js, Express.js |
 | Database | MongoDB Atlas, Mongoose |
 | AI Integration | Google Gemini API |
-| Authentication | JSON Web Tokens (JWT), bcrypt |
-| Security | Helmet, Express Rate Limit, CORS |
-| Icons | Lucide React |
-| Deployment | Vercel, Render |
-| Version Control | Git, GitHub |
 
 ## Local setup
 
