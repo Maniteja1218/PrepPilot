@@ -13,25 +13,19 @@ The first request after a period of inactivity may take about a minute while the
 3. **Resume later.** Submitted answers are saved. Open Incomplete Interviews to continue at the next unanswered question. Unsubmitted drafts are not saved.
 4. **Review your results.** Complete the session or end it early after submitting an answer. Open Past Interviews to see your score, areas for improvement, and a question-by-question review.
 
-The dashboard shows interview counts and the three most recent sessions. Starting another interview on the same topic creates a separate session. PrepPilot uses up to 50 distinct questions from 10 recent matching interviews to reduce repetition.
+## Tech Stack
 
-## How scoring works
-
-Gemini returns structured feedback, a sample answer, and a score out of 10 for each submitted response. The server assigns zero to recognized non-answers such as `idk` or `skip` and requests a fresh main question if the session continues.
-
-The report rounds the total points earned as a percentage of the maximum points for submitted answers. For example, scores of 8, 7, and 0 for a submitted skip give **50%**. If you end a five-question session there, the two unattempted questions are excluded.
-
-AI feedback can be inaccurate. Questions and answers are sent to Gemini for evaluation, so avoid entering confidential information.
-
-## Architecture
-
-| Layer | Tools and responsibilities |
-| --- | --- |
-| Frontend | React, Vite, React Router, CSS, and Lucide icons handle navigation, interview forms, and reports. |
-| API | Node.js and Express validate requests, manage sessions, and call Gemini through `@google/genai`. |
-| Data | MongoDB Atlas and Mongoose store users, interview progress, and reports. |
-| Authentication | bcrypt hashes passwords. JWTs expire after one hour, and interview queries are scoped to the signed-in user. |
-| Hosting | Vercel serves the client and Render runs the API. |
+| Category | Technologies |
+|----------|-------------|
+| Frontend | React.js, Vite, React Router, CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas, Mongoose |
+| AI Integration | Google Gemini API |
+| Authentication | JSON Web Tokens (JWT), bcrypt |
+| Security | Helmet, Express Rate Limit, CORS |
+| Icons | Lucide React |
+| Deployment | Vercel, Render |
+| Version Control | Git, GitHub |
 
 ## Local setup
 
